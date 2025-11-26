@@ -1,0 +1,30 @@
+ CREATE TABLE lulu_sales_data (
+    orderid VARCHAR(50),
+    customerid VARCHAR(50),
+    orderdate DATE,
+    category VARCHAR(100),
+    region VARCHAR(100),
+    quantity INT,
+    unitprice NUMERIC(10,2),
+    discount NUMERIC(10,2),
+    sales NUMERIC(12,2),
+    cost NUMERIC(12,2),
+    profit NUMERIC(12,2),
+    month VARCHAR(20),
+    quarter VARCHAR(20),
+    discount_percent NUMERIC(5,2),
+    d_price NUMERIC(12,2),
+    profit_margins NUMERIC(5,2),
+    customer_first DATE,
+    customer_last DATE,
+    purchase_count INT,
+    monetary_value NUMERIC(12,2),
+    recency INT,
+    r_score INT,
+    f_score INT,
+    m_score INT,
+    rfm_score VARCHAR(10),
+    rfm_segment VARCHAR(50)
+);
+
+
